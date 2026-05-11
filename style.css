@@ -1,0 +1,198 @@
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+header {
+    background-color: #4a4a6a;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+}
+
+h2 {
+    color: #42035d;
+    text-align: center;
+}
+
+nav {
+    background-color: #6a6a8a;
+    padding: 1rem;
+    display: flex;
+    justify-content: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 0.5rem 1rem;
+}
+
+nav a:hover {
+    background-color: #56567c;
+    border-radius: 5px;
+}
+
+.saturs {
+    width: 80%;
+    margin: auto;
+    overflow: hidden;
+    padding: 20px;
+}
+
+.produkti {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+#centrs {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+#atpakal-produkti {
+    background-color: #42035d;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    border-radius: 5px;
+    display: block;
+    margin: 20px auto;
+}
+
+#atpakal-produkti:hover {
+    background-color: #5b5b88;
+    animation-name: atpProduktiAnim;
+    animation-duration: 0.5s;
+}
+
+@keyframes atpProduktiAnim {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+    100% { transform: translateY(0); }
+}
+
+.produkts {
+    background-color: white;
+    border: 1px solid #ddd;
+    padding: 15px;
+    margin-bottom: 20px;
+    width: 30%;
+    text-align: center;
+}
+
+img {
+    max-width: 100%;
+    height: 200px;
+}
+
+footer {
+    background-color: #4a4a6a;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+    width: 100%;
+}
+
+#sakums-footer {
+    font-size: 1.2rem;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+    width: 100%;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+}
+
+#par-mums-info {
+    font-size: 1.2rem;
+    color: #0d0411;
+    text-align: center;
+}
+
+#sakums-info {
+    font-size: 1.2rem;
+    color: #0d0411;
+    text-align: center;
+}
+
+button {
+    background-color: #42035d;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover {
+    background-color: #5b5b88;
+    animation-name: buttonHoverAnim;
+    animation-duration: 0.5s;
+}
+
+@keyframes buttonHoverAnim {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+    100% { transform: translateY(0); }
+}
+
+#groza-lietas {
+    margin-top: 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background-color: #fff;
+    padding: 10px;
+}
+
+#groza-lietas p {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #fff;
+    padding: 15px;
+    border-bottom: 1px solid #eee;
+    margin: 0;
+}
+
+#groza-lietas p:last-child {
+    border-bottom: none;
+}
+
+h3 {
+    text-align: right;
+    padding-right: 20px;
+    color: #42035d;
+}
+
+button[onclick="iztuksotGrozu()"] {
+    background-color: #a32a2a;
+    display: block;
+    margin: 20px auto;
+}
+
+button[onclick="iztuksotGrozu()"]:hover {
+    background-color: #7a1f1f;
+    animation-name: iztuksotAnim;
+    animation-duration: 0.5s;
+}
+
+@keyframes iztuksotAnim {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+    100% { transform: translateY(0); }
+}
+
+#groza-teksts {
+    text-align: center;
+    font-size: 1.2rem;
+    color: #0d0411;
+}
